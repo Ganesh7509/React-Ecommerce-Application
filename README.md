@@ -183,14 +183,14 @@ Ganesh Kunde
 🖼️ **Screenshots**
 
 **🏠 Landing Page**
-![Landing Page](./screenshots/home.png)
+![Landing Page](https://github.com/Ganesh7509/React-Ecommerce-Application/blob/main/src/screenshots/home.png)
 
 **🛍️ Product Page**
-![Product Page](./screenshots/product.png)
+![Product Page](https://github.com/Ganesh7509/React-Ecommerce-Application/blob/main/src/screenshots/product.png)
 
 
 **🛒 Cart Page**
-![Cart Page](./screenshots/cart.png)
+![Cart Page](https://github.com/Ganesh7509/React-Ecommerce-Application/blob/main/src/screenshots/cart.png)
 
 **💰 Checkout Page**
-![Checkout Page](./screenshots/checkout.png)
+![Checkout Page](https://github.com/Ganesh7509/React-Ecommerce-Application/blob/main/src/screenshots/checkout.png)
